@@ -63,3 +63,6 @@ Maintain strong relationships with your suppliers through our comprehensive vend
 
 #### Vendor Category
 ![Vendor Category](/public/images/Screenshots/vendor-category.png) <sup>Organize your vendors into categories for easier management and reporting.</sup>
+
+---
+Made with ❤️ by Marnitz Malan
