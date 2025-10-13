@@ -17,7 +17,7 @@ StockFlow is a powerful, user-friendly inventory management system built with La
 - **Category Management**: Organize your products with a flexible category system, including subcategories.
 - **User-friendly Interface**: Intuitive design built with Vue.js and styled with Tailwind CSS.
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - **Backend Framework**: [Laravel](https://laravel.com/) - A robust PHP framework for web artisans
 - **Frontend Framework**: [Vue.js](https://vuejs.org/) - The Progressive JavaScript Framework
