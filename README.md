@@ -9,7 +9,7 @@ StockFlow is a powerful, user-friendly inventory management system built with La
 [https://stockflow.marnitzmalan.com/](https://stockflow.marnitzmalan.com/)
 
 
-## ✨ Features
+## Features
 
 - **Inventory Management**: Keep track of your stock levels, set low stock alerts, and manage product details.
 - **Sales Tracking**: Record and analyze sales data to make informed business decisions.
@@ -28,7 +28,7 @@ StockFlow is a powerful, user-friendly inventory management system built with La
 - **HTTP Client**: [Axios](https://axios-http.com/) - Promise based HTTP client for the browser and node.js
 - **Build Tool**: [Vite](https://vitejs.dev/) - Next Generation Frontend Tooling
 
-## 📊 Inventory Management
+## Inventory Management
 
 Efficiently manage your stock levels, product details, and sales data with our comprehensive inventory management tools. From real-time tracking to insightful analytics, stay on top of your inventory effortlessly.
 
@@ -47,14 +47,14 @@ Efficiently manage your stock levels, product details, and sales data with our c
 #### Sales Overview
 ![Sales Overview](/public/images/Screenshots/sales.png) <sup>Track your sales performance and analyze trends with detailed reports and charts.</sup>
 
-## 🛒 Point of Sale (POS)
+## Point of Sale (POS)
 
 Streamline your sales process with our intuitive Point of Sale system. Designed for speed and ease of use, it integrates seamlessly with your inventory for real-time stock updates.
 
 #### POS Interface
 ![POS](/public/images/Screenshots/pos.png) <sup>Streamline your sales process with our user-friendly POS interface.</sup>
 
-## 📦 Vendor Management
+## Vendor Management
 
 Maintain strong relationships with your suppliers through our comprehensive vendor management system. Keep track of all supplier information, manage orders, and optimize your procurement process.
 
